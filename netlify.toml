@@ -1,0 +1,15 @@
+[build]
+  command = "pnpm build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# React Router uses client-side routing (BrowserRouter). Without this,
+# loading /history or /settings directly — or refreshing on them — 404s,
+# because Netlify's static file server has no idea those paths exist; it
+# needs to always hand back index.html and let the app's own router take over.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

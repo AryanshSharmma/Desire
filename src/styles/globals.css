@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+@import './tokens.css';
+@import './typography.css';
+@import './animations.css';
+
+@theme {
+  --color-void: var(--bg-void);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-brass: var(--accent-brass);
+  --color-brass-dim: var(--accent-brass-dim);
+}
+
+* {
+  border-color: var(--border-hairline);
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  min-height: 100dvh;
+}
+
+::selection {
+  background: var(--accent-brass-soft);
+  color: var(--text-primary);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--bg-elevated-hover);
+  border-radius: var(--radius-full);
+  border: 2px solid var(--bg-void);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-hairline-strong);
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--bg-void), 0 0 0 4px var(--border-focus);
+  border-radius: var(--radius-sm);
+}
+
+.hairline-top {
+  border-top: 1px solid var(--border-hairline);
+}
+.hairline-bottom {
+  border-bottom: 1px solid var(--border-hairline);
+}

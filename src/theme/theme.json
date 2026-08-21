@@ -1,0 +1,103 @@
+{
+  "name": "desire",
+  "description": "Layered charcoal, soft silver text, and a single brass accent that stands for what has been earned.",
+  "color": {
+    "bg": {
+      "void": "#0B0C0E",
+      "surface": "#141519",
+      "elevated": "#1B1D22",
+      "elevatedHover": "#22242A",
+      "overlay": "rgba(11, 12, 14, 0.72)"
+    },
+    "border": {
+      "hairline": "rgba(237, 235, 230, 0.07)",
+      "hairlineStrong": "rgba(237, 235, 230, 0.13)",
+      "focus": "rgba(199, 166, 103, 0.55)"
+    },
+    "text": {
+      "primary": "#EDEBE6",
+      "secondary": "#9C9DA5",
+      "tertiary": "#5E5F66",
+      "onAccent": "#141216"
+    },
+    "accent": {
+      "brass": "#C7A667",
+      "brassDim": "#8F7A4D",
+      "brassSoft": "rgba(199, 166, 103, 0.14)"
+    },
+    "signal": {
+      "success": "#7C9070",
+      "successSoft": "rgba(124, 144, 112, 0.14)",
+      "error": "#A8604C",
+      "errorSoft": "rgba(168, 96, 76, 0.14)"
+    }
+  },
+  "typography": {
+    "family": {
+      "display": "'Fraunces', ui-serif, Georgia, serif",
+      "body": "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
+      "numeric": "'Inter', sans-serif"
+    },
+    "scale": {
+      "display": { "size": "clamp(3.5rem, 8vw, 6.5rem)", "lineHeight": "0.98", "tracking": "-0.02em", "weight": "400" },
+      "h1": { "size": "clamp(2rem, 4vw, 2.75rem)", "lineHeight": "1.08", "tracking": "-0.015em", "weight": "400" },
+      "h2": { "size": "1.5rem", "lineHeight": "1.2", "tracking": "-0.01em", "weight": "500" },
+      "h3": { "size": "1.125rem", "lineHeight": "1.3", "tracking": "-0.005em", "weight": "500" },
+      "body": { "size": "0.9375rem", "lineHeight": "1.6", "tracking": "0em", "weight": "400" },
+      "small": { "size": "0.8125rem", "lineHeight": "1.5", "tracking": "0.005em", "weight": "400" },
+      "eyebrow": { "size": "0.75rem", "lineHeight": "1", "tracking": "0.12em", "weight": "500" },
+      "statValue": { "size": "clamp(2rem, 3.5vw, 2.75rem)", "lineHeight": "1", "tracking": "-0.02em", "weight": "500" }
+    }
+  },
+  "space": {
+    "0": "0",
+    "1": "0.25rem",
+    "2": "0.5rem",
+    "3": "0.75rem",
+    "4": "1rem",
+    "5": "1.5rem",
+    "6": "2rem",
+    "7": "2.5rem",
+    "8": "3rem",
+    "9": "4rem",
+    "10": "5rem",
+    "11": "6.5rem",
+    "12": "8rem"
+  },
+  "radius": {
+    "sm": "0.5rem",
+    "md": "0.875rem",
+    "lg": "1.25rem",
+    "xl": "1.75rem",
+    "full": "999px"
+  },
+  "shadow": {
+    "sm": "0 1px 2px rgba(0,0,0,0.24)",
+    "md": "0 4px 16px -4px rgba(0,0,0,0.4)",
+    "lg": "0 16px 48px -12px rgba(0,0,0,0.55)",
+    "ring": "0 0 0 1px rgba(237,235,230,0.06)"
+  },
+  "motion": {
+    "duration": {
+      "instant": "80ms",
+      "fast": "160ms",
+      "base": "280ms",
+      "slow": "480ms",
+      "deliberate": "720ms"
+    },
+    "ease": {
+      "standard": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "out": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "inOut": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "enter": "cubic-bezier(0.22, 1, 0.36, 1)"
+    }
+  },
+  "zIndex": {
+    "base": 0,
+    "nav": 30,
+    "dropdown": 40,
+    "overlay": 50,
+    "modal": 60,
+    "toast": 70
+  }
+}

@@ -1,0 +1,82 @@
+:root {
+  /* ---- background ---- */
+  --bg-void: #0b0c0e;
+  --bg-surface: #141519;
+  --bg-elevated: #1b1d22;
+  --bg-elevated-hover: #22242a;
+  --bg-overlay: rgba(11, 12, 14, 0.72);
+
+  /* ---- border ---- */
+  --border-hairline: rgba(237, 235, 230, 0.07);
+  --border-hairline-strong: rgba(237, 235, 230, 0.13);
+  --border-focus: rgba(199, 166, 103, 0.55);
+
+  /* ---- text ---- */
+  --text-primary: #edebe6;
+  --text-secondary: #9c9da5;
+  --text-tertiary: #5e5f66;
+  --text-on-accent: #141216;
+
+  /* ---- accent ---- */
+  --accent-brass: #c7a667;
+  --accent-brass-dim: #8f7a4d;
+  --accent-brass-soft: rgba(199, 166, 103, 0.14);
+
+  /* ---- signal ---- */
+  --signal-success: #7c9070;
+  --signal-success-soft: rgba(124, 144, 112, 0.14);
+  --signal-error: #a8604c;
+  --signal-error-soft: rgba(168, 96, 76, 0.14);
+
+  /* ---- type families ---- */
+  --font-display: 'Fraunces', ui-serif, Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* ---- space ---- */
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 2.5rem;
+  --space-8: 3rem;
+  --space-9: 4rem;
+  --space-10: 5rem;
+  --space-11: 6.5rem;
+  --space-12: 8rem;
+
+  /* ---- radius ---- */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-full: 999px;
+
+  /* ---- shadow ---- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 4px 16px -4px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 16px 48px -12px rgba(0, 0, 0, 0.55);
+  --shadow-ring: 0 0 0 1px rgba(237, 235, 230, 0.06);
+
+  /* ---- motion ---- */
+  --duration-instant: 80ms;
+  --duration-fast: 160ms;
+  --duration-base: 280ms;
+  --duration-slow: 480ms;
+  --duration-deliberate: 720ms;
+
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* ---- z-index ---- */
+  --z-base: 0;
+  --z-nav: 30;
+  --z-dropdown: 40;
+  --z-overlay: 50;
+  --z-modal: 60;
+  --z-toast: 70;
+}
